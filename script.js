@@ -20,54 +20,55 @@ const translations = {
     navContact: "संपर्क",
     heroLocation: "चाळीसगाव, भडगाव रोड, महाराष्ट्र",
     heroTagline: "\"आपल्या शुभक्षणांचा सुंदर सोहळा...\"",
-    heroSupport: "शाही विवाहसोहळा आणि रुचकर मेजवानीसाठी एक खास ठिकाण.",
+    heroSupport: "शाही विवाहसोहळा आणि दर्जेदार केटरिंग सेवेचे खास ठिकाण.",
     heroCta: "बुकिंगसाठी संपर्क करा",
     heroDiscountPill: "सवलतीचे दर व दर्जेदार सेवा",
-    frontDiscountTitle: "कुटुंब व सर्व कार्यक्रमांसाठी सवलतीचे दर",
-    frontDiscountSub: "लग्न आणि कौटुंबिक समारंभांसाठी खास पॅकेजेस उपलब्ध.",
-    frontQualityTitle: "पारदर्शक शुल्क व उत्तम दर्जाची सेवा",
-    frontQualitySub: "प्रशस्त हॉल, स्वच्छता, सुसज्ज सजावट आणि रुचकर केटरिंगचा संपूर्ण ताळमेळ.",
+    frontDiscountTitle: "सवलतीच्या दरात केटरिंग व हॉल सेवा",
+    frontDiscountSub: "सर्व शुभकार्यांसाठी दर्जेदार जेवण व हॉल सुविधा सवलतीच्या पॅकेजमध्ये.",
+    frontQualityTitle: "दरांप्रमाणेच सर्व सेवांचा दर्जाही उच्च",
+    frontQualitySub: "दर जास्त वाटल्यास लक्षात घ्या — जेवण, स्वच्छता व सजावटीचा दर्जाही तितकाच श्रेष्ठ असतो.",
     aboutEyebrow: "आमच्याबद्दल",
     aboutHeading: "आनंदाच्या क्षणांसाठी खास ठिकाण",
     aboutLine1:
-      "चाळीसगाव, भडगाव रोड येथे स्थित वैभव मंगल कार्यालय हे आपल्या कुटुंबातील प्रत्येक मंगल कार्याला एक अविस्मरणीय व शाही स्वरूप देणारे ठिकाण आहे.",
+      "भडगाव रोड, चाळीसगाव येथील वैभव मंगल कार्यालय आपल्या प्रत्येक शुभकार्याला भव्य आणि सुसज्ज स्वरूप देते.",
     aboutLine2:
-      "भव्य आसनव्यवस्था, परंपरा जपणारे आदरातिथ्य आणि चविष्ट मेजवानी यांच्या संगमातून आम्ही आपला सोहळा अधिक समृद्ध करतो.",
+      "प्रशस्त बैठक व्यवस्था, उत्तम स्वच्छता आणि दर्जेदार केटरिंग सेवेतून आपला सोहळा निर्विघ्नपणे पार पडतो.",
     hallEyebrow: "विवाह हॉल",
     hallHeading: "तुमच्या स्वप्नातील विवाहसोहळा",
-    hallCapacityValue: "२००० पाहुण्यांची क्षमता",
-    hallCapacityLabel: "भव्य व प्रशस्त विवाह सभागृह",
-    hallDesc: "भव्य व्यासपीठ, आकर्षक सजावट आणि २००० पाहुण्यांसाठी सुसज्ज बैठक व्यवस्था.",
+    hallCapacityValue: "२००० क्षमता",
+    hallCapacityLabel: "प्रशस्त सभागृह",
+    hallDesc: "भव्य व्यासपीठ, आकर्षक सजावट व २००० पाहुण्यांसाठी सुसज्ज बैठक व्यवस्था.",
     hallLocationBadge: "चाळीसगाव, भडगाव रोड",
     discountTagTitle: "सवलतीचे दर",
-    discountTagCta: "आत्ताच संपर्क करा",
+    discountTagCta: "संपर्क करा",
     cateringEyebrow: "केटरिंग",
     cateringHeading: "चवीतून जपलेली परंपरा",
-    cateringIntro: "अस्सल महाराष्ट्रीयन चव आणि सात्त्विक पाहुणचाराची परंपरा.",
+    cateringIntro: "सवलतीच्या दरात उत्तम दर्जाचे, रुचकर व स्वच्छ केटरिंग पॅकेज उपलब्ध.",
     cat1: "पारंपरिक महाराष्ट्रीयन जेवण",
     cat2: "शाकाहारी मेजवानी",
     cat3: "लग्न आणि समारंभ केटरिंग",
     cateringCta: "मेन्यू आणि चौकशी",
     galleryEyebrow: "गॅलरी",
     galleryHeading: "आठवणींचे सुंदर क्षण",
-    galTabAll: "सर्व फोटो",
-    galTabDecorative: "आकर्षक सजावट",
-    galTabSimple: "साधी व प्रशस्त मांडणी",
+    galTabAll: "सर्व",
+    galTabDecorative: "सजावट",
+    galTabSimple: "साधी मांडणी",
+    galSwipeHint: "स्वाइप करा →",
     galDecorativeTitle: "आकर्षक सजावट व भव्य व्यासपीठ",
-    galDecorativeSub: "शाही मंडप, फुलांची आरास आणि आकर्षक प्रकाशयोजना",
+    galDecorativeSub: "शाही मंडप, फुलांची आरास व प्रकाशयोजना",
     galSimpleTitle: "प्रशस्त सभागृह व साधी मांडणी",
-    galSimpleSub: "स्वच्छ, हवेशीर हॉल आणि सर्व कौटुंबिक कार्यक्रमांसाठी सुटसुटीत व्यवस्था",
+    galSimpleSub: "स्वच्छ, हवेशीर हॉल व कौटुंबिक कार्यक्रमांसाठी सुटसुटीत व्यवस्था",
     contactEyebrow: "संपर्क आणि बुकिंग",
     contactHeading: "आपला खास दिवस आजच ठरवा",
-    contactSub: "लग्न, साखरपुडा किंवा केटरिंग चौकशीसाठी थेट संपर्क साधा किंवा खालील फॉर्म भरा.",
+    contactSub: "थेट कॉल / व्हॉट्सअ‍ॅप करा किंवा बुकिंग फॉर्म भरा.",
     addressFull: "भडगाव रोड, चाळीसगाव, जि. जळगाव, महाराष्ट्र",
     proprietorName: "भास्कर (भाऊसाहेब) चौधरी — 9422781260 / 9096177737",
     visitCardLabel: "अधिकृत व्हिजिटिंग कार्ड",
-    visitCardTapHint: "मोठे करण्यासाठी क्लिक करा",
-    ratesHeading: "कुटुंब व सर्व कार्यक्रमांसाठी विशेष सवलतीचे दर",
-    ratesContactTag: "आत्ताच संपर्क करा",
+    visitCardTapHint: "झूम करा",
+    ratesHeading: "सवलतीच्या दरात केटरिंग व सर्व सुविधा",
+    ratesContactTag: "संपर्क करा",
     ratesQualityDesc:
-      "आमच्या शुल्कामध्ये प्रशस्त सभागृह, स्वच्छता, सुसज्ज सजावट, अनुभवी पाहुणचार आणि उत्तम दर्जाच्या केटरिंग सेवेचा समावेश आहे — पारदर्शक दरात उच्च दर्जाची सेवा हीच आमची ओळख.",
+      "सवलतीच्या दरात केटरिंग (दर्जेदार जेवण) व सर्व हॉल सुविधा उपलब्ध — दर जास्त वाटल्यास लक्षात घ्या, जेवणाचा व सेवांचा दर्जाही तितकाच उच्च असतो.",
     whatsappBtn: "व्हॉट्सअ‍ॅप करा",
     callBtn: "कॉल करा",
     fabWhatsapp: "व्हॉट्सअ‍ॅप",
@@ -96,11 +97,15 @@ const translations = {
     ariaLightboxClose: "फोटो बंद करा",
     ariaLightboxPrev: "मागील फोटो",
     ariaLightboxNext: "पुढील फोटो",
+    errRequired: "कृपया आपले नाव, मोबाईल नंबर आणि कार्यक्रमाची तारीख भरा.",
+    errPhone: "कृपया वैध १० अंकी मोबाईल नंबर प्रविष्ट करा.",
+    errDate: "कृपया आजची किंवा पुढील वैध तारीख निवडा.",
+    imgLogoAlt: "श्री गणेश शुभ चिन्ह — वैभव मंगल कार्यालय",
     imgHeroAlt: "वैभव मंगल कार्यालय मुख्य विवाह मंडप आणि भव्य सजावट",
     imgAboutAlt: "वैभव मंगल कार्यालय श्री गणेश मूर्ती व मयूर स्तंभ मंगल सजावट",
     imgHallAlt: "वैभव मंगल कार्यालय २००० पाहुण्यांच्या क्षमतेचा भव्य विवाह हॉल आणि आसनव्यवस्था",
-    imgCat1Alt: "वैभव मंगल कार्यालय समारंभ व पॅकेज व्यवस्था",
-    imgCat2Alt: "वैभव मंगल कार्यालय प्रशस्त पाहुणचार व आसनव्यवस्था",
+    imgCat1Alt: "वैभव मंगल कार्यालय समारंभ व केटरिंग पॅकेज व्यवस्था",
+    imgCat2Alt: "वैभव मंगल कार्यालय प्रशस्त सभागृह व सुसज्ज बैठक व्यवस्था",
     imgDeco1Alt: "सजवलेले विवाह सभागृह आणि भव्य आसनव्यवस्था",
     imgDeco2Alt: "सुसज्ज आसनव्यवस्था व रेड कार्पेट मांडणी",
     imgDeco3Alt: "आकर्षक मंडप पडदे आणि रंगीत विद्युत रोषणाई",
@@ -124,54 +129,55 @@ const translations = {
     navContact: "Contact",
     heroLocation: "Chalisgaon, Bhadgaon Road, Maharashtra",
     heroTagline: "\"A Graceful Celebration of Your Auspicious Moments...\"",
-    heroSupport: "A distinguished destination for royal weddings and authentic culinary feasts.",
+    heroSupport: "A grand destination for weddings and quality catering services.",
     heroCta: "Contact for Booking",
     heroDiscountPill: "Discounted Rates & Quality Service",
-    frontDiscountTitle: "Discounted Rates for Family & All Functions",
-    frontDiscountSub: "Special value packages available for weddings and family celebrations.",
-    frontQualityTitle: "Transparent Charges & Quality Service",
-    frontQualitySub: "Spacious hall, spotless upkeep, thoughtful decor, and authentic catering included.",
+    frontDiscountTitle: "Catering & Hall at Discounted Rates",
+    frontDiscountSub: "Quality food catering and full hall facilities in discounted packages.",
+    frontQualityTitle: "High Food & Service Quality Matching Rates",
+    frontQualitySub: "If a rate feels higher, note that our food, cleanliness, and decor quality are equally superior.",
     aboutEyebrow: "About Us",
     aboutHeading: "A Special Place for Joyous Moments",
     aboutLine1:
-      "Located on Bhadgaon Road in Chalisgaon, Vaibhav Mangal Karyalaya brings royal grace and timeless warmth to every family celebration.",
+      "Vaibhav Mangal Karyalaya on Bhadgaon Road, Chalisgaon brings grand space and neat management to every celebration.",
     aboutLine2:
-      "With expansive seating, heartfelt Maharashtrian hospitality, and memorable cuisine, we turn your cherished occasions into lifelong memories.",
+      "With spacious seating, spotless upkeep, and quality catering packages, your event unfolds effortlessly.",
     hallEyebrow: "Wedding Hall",
     hallHeading: "The Wedding of Your Dreams",
-    hallCapacityValue: "2,000 Guest Capacity",
-    hallCapacityLabel: "Grand & Spacious Wedding Hall",
-    hallDesc: "A grand ceremonial stage, elegant draping, and spacious seating for up to 2,000 guests.",
+    hallCapacityValue: "2,000 Guests",
+    hallCapacityLabel: "Spacious Hall",
+    hallDesc: "Grand stage, elegant decor, and comfortable seating for up to 2,000 guests.",
     hallLocationBadge: "Chalisgaon, Bhadgaon Road",
     discountTagTitle: "Discounted Rates",
     discountTagCta: "Contact Now",
     cateringEyebrow: "Catering",
     cateringHeading: "Tradition Preserved Through Taste",
-    cateringIntro: "Authentic Maharashtrian flavours served with timeless warmth.",
+    cateringIntro: "Delicious, hygienic catering packages available at discounted rates.",
     cat1: "Traditional Maharashtrian Cuisine",
     cat2: "Vegetarian Feast",
     cat3: "Wedding & Ceremony Catering",
     cateringCta: "Menu & Enquiry",
     galleryEyebrow: "Gallery",
     galleryHeading: "Beautiful Moments of Memories",
-    galTabAll: "All Photos",
-    galTabDecorative: "Decorative Setup",
-    galTabSimple: "Simple & Spacious Hall",
-    galDecorativeTitle: "Decorative Stage & Grand Hall Setup",
-    galDecorativeSub: "Royal floral mandap, ceiling drapes, and festive stage lighting",
+    galTabAll: "All",
+    galTabDecorative: "Decorative",
+    galTabSimple: "Simple Hall",
+    galSwipeHint: "Swipe →",
+    galDecorativeTitle: "Decorative Stage & Hall Setup",
+    galDecorativeSub: "Royal floral mandap, drapes, and festive lighting",
     galSimpleTitle: "Simple & Spacious Hall Layout",
-    galSimpleSub: "Clean, airy seating and neat stage setup for all family functions",
+    galSimpleSub: "Clean, airy seating and neat stage for all functions",
     contactEyebrow: "Booking & Contact",
     contactHeading: "Reserve Your Special Day Today",
-    contactSub: "Reach out directly via WhatsApp or phone, or send your event enquiry below.",
+    contactSub: "Call / WhatsApp directly or fill the quick enquiry form.",
     addressFull: "Bhadgaon Road, Chalisgaon, Dist. Jalgaon, Maharashtra",
     proprietorName: "Bhaskar (Bhausaheb) Chaudhari — 9422781260 / 9096177737",
     visitCardLabel: "Official Visiting Card",
-    visitCardTapHint: "Tap to view full size",
-    ratesHeading: "Special Discounted Rates for Family & All Functions",
+    visitCardTapHint: "Tap to zoom",
+    ratesHeading: "Catering & Venue at Discounted Rates",
     ratesContactTag: "Contact Now",
     ratesQualityDesc:
-      "Our charges reflect complete care: a spacious well-maintained hall, thoughtful decor, attentive hospitality, and quality catering services so your celebration unfolds effortlessly.",
+      "Quality food catering and full hall services at discounted rates — if a rate ever feels higher, note that our food and service quality is equally high.",
     whatsappBtn: "WhatsApp Us",
     callBtn: "Call Now",
     fabWhatsapp: "WhatsApp",
@@ -200,6 +206,10 @@ const translations = {
     ariaLightboxClose: "Close image viewer",
     ariaLightboxPrev: "Previous photo",
     ariaLightboxNext: "Next photo",
+    errRequired: "Please enter your name, mobile number, and event date.",
+    errPhone: "Please enter a valid 10-digit mobile number.",
+    errDate: "Please choose today or an upcoming event date.",
+    imgLogoAlt: "Auspicious Shree Ganesh Emblem — Vaibhav Mangal Karyalaya",
     imgHeroAlt: "Vaibhav Mangal Karyalaya grand wedding stage and floral decor",
     imgAboutAlt: "Auspicious Lord Ganesha altar with decorative peacock pillars at Vaibhav Mangal Karyalaya",
     imgHallAlt: "Vaibhav Mangal Karyalaya decorated wedding hall with 2,000 guest seating",
@@ -238,6 +248,66 @@ let currentLang = "mr";
 let currentGalleryIndex = 0;
 let currentGalleryFilter = "all";
 let lastEnquiryWhatsappUrl = `https://wa.me/${PRIMARY_WHATSAPP_NUMBER}`;
+let lightboxSwitchTimer = null;
+let lightboxCleanupTimer = null;
+const preloadedUrls = new Set();
+
+/* Safe Dialog Helpers & Background Scroll Lock */
+function syncModalScrollLock() {
+  const anyOpen = Boolean(document.querySelector("dialog[open]"));
+  document.body.classList.toggle("is-modal-open", anyOpen);
+}
+
+function openDialog(dialog) {
+  if (!dialog || dialog.open) return;
+  if (typeof dialog.showModal === "function") {
+    dialog.showModal();
+  } else {
+    dialog.setAttribute("open", "");
+  }
+  syncModalScrollLock();
+}
+
+function closeDialog(dialog) {
+  if (!dialog || !dialog.open) return;
+  if (typeof dialog.close === "function") {
+    dialog.close();
+  } else {
+    dialog.removeAttribute("open");
+  }
+  syncModalScrollLock();
+}
+
+function getLocalTodayIso() {
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+function sanitizeField(str, maxLen = 80) {
+  return String(str || "")
+    .replace(/[\u0000-\u001F\u007F<>]/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, maxLen);
+}
+
+function setFormError(errorKey) {
+  const errEl = document.getElementById("form-error");
+  if (!errEl) return;
+  if (!errorKey) {
+    errEl.hidden = true;
+    errEl.textContent = "";
+    errEl.removeAttribute("data-error-key");
+    return;
+  }
+  const dict = translations[currentLang] || translations.mr;
+  errEl.textContent = dict[errorKey] || "";
+  errEl.setAttribute("data-error-key", errorKey);
+  errEl.hidden = false;
+}
 
 function setLanguage(lang) {
   currentLang = translations[lang] ? lang : "mr";
@@ -278,8 +348,15 @@ function setLanguage(lang) {
   updateLanguageButtons(currentLang);
   updateLightboxCaption();
 
+  // Re-translate active form error if currently visible
+  const errEl = document.getElementById("form-error");
+  const activeErrKey = errEl?.getAttribute("data-error-key");
+  if (activeErrKey && !errEl.hidden) {
+    errEl.textContent = dict[activeErrKey] || "";
+  }
+
   try {
-    localStorage.setItem("vmk_lang", currentLang);
+    sessionStorage.setItem("vmk_lang", currentLang);
   } catch (_) {
     /* Ignore storage blocks in restricted modes */
   }
@@ -342,11 +419,33 @@ function updateLightboxCaption() {
   }
 }
 
+function preloadImage(url) {
+  if (!url || preloadedUrls.has(url)) return;
+  preloadedUrls.add(url);
+  const probe = new Image();
+  probe.decoding = "async";
+  probe.src = url;
+}
+
+function preloadAdjacentLightboxPhotos() {
+  const pool = getActiveLightboxIndices();
+  if (pool.length <= 1) return;
+  const curPos = Math.max(pool.indexOf(currentGalleryIndex), 0);
+  const nextItem = galleryItems[pool[(curPos + 1) % pool.length]];
+  const prevItem = galleryItems[pool[(curPos - 1 + pool.length) % pool.length]];
+  if (nextItem) preloadImage(nextItem.src);
+  if (prevItem) preloadImage(prevItem.src);
+}
+
 function openLightbox(index) {
   currentGalleryIndex = (index + galleryItems.length) % galleryItems.length;
   const dialog = document.getElementById("gallery-lightbox");
   const img = document.getElementById("lightbox-img");
   if (!dialog || !img) return;
+
+  if (lightboxSwitchTimer) clearTimeout(lightboxSwitchTimer);
+  if (lightboxCleanupTimer) clearTimeout(lightboxCleanupTimer);
+  img.classList.remove("is-switching");
 
   const isSingle = galleryItems[currentGalleryIndex]?.category === "card";
   document.querySelectorAll(".lightbox-nav-btn").forEach((btn) => {
@@ -355,10 +454,8 @@ function openLightbox(index) {
 
   img.src = galleryItems[currentGalleryIndex].src;
   updateLightboxCaption();
-
-  if (!dialog.open) {
-    dialog.showModal();
-  }
+  openDialog(dialog);
+  preloadAdjacentLightboxPhotos();
 }
 
 function stepLightbox(delta) {
@@ -368,17 +465,27 @@ function stepLightbox(delta) {
   const pool = getActiveLightboxIndices();
   if (pool.length <= 1) return;
 
+  if (lightboxSwitchTimer) clearTimeout(lightboxSwitchTimer);
+  if (lightboxCleanupTimer) clearTimeout(lightboxCleanupTimer);
+
   const curPos = Math.max(pool.indexOf(currentGalleryIndex), 0);
   const nextPos = (curPos + delta + pool.length) % pool.length;
   currentGalleryIndex = pool[nextPos];
   img.classList.add("is-switching");
 
-  setTimeout(() => {
-    img.src = galleryItems[currentGalleryIndex].src;
+  lightboxSwitchTimer = setTimeout(() => {
+    const targetSrc = galleryItems[currentGalleryIndex].src;
+    const clearSwitch = () => {
+      img.classList.remove("is-switching");
+      if (lightboxCleanupTimer) clearTimeout(lightboxCleanupTimer);
+    };
+    img.onload = clearSwitch;
+    img.onerror = clearSwitch;
+    img.src = targetSrc;
     updateLightboxCaption();
-    img.onload = () => img.classList.remove("is-switching");
-    setTimeout(() => img.classList.remove("is-switching"), 120);
-  }, 110);
+    preloadAdjacentLightboxPhotos();
+    lightboxCleanupTimer = setTimeout(clearSwitch, 180);
+  }, 95);
 }
 
 /* Preselect event type from Catering CTA */
@@ -389,30 +496,70 @@ function preselectEvent(typeVal) {
   }
 }
 
-/* Enquiry Submission */
+/* Enquiry Submission (Hardened Validation, Sanitization & Anti-Bot Honeypot) */
 function handleEnquirySubmit(e) {
   e.preventDefault();
 
-  const name = (document.getElementById("input-name")?.value || "").trim();
-  const phone = (document.getElementById("input-phone")?.value || "").trim();
-  const date = (document.getElementById("input-date")?.value || "").trim();
+  // Silently drop automated bot submissions that fill the hidden honeypot
+  const honeypot = document.getElementById("input-website");
+  if (honeypot && honeypot.value.trim() !== "") {
+    e.target.reset();
+    return;
+  }
+
+  const nameInput = document.getElementById("input-name");
+  const phoneInput = document.getElementById("input-phone");
+  const dateInput = document.getElementById("input-date");
   const typeSelect = document.getElementById("input-type");
-  const eventLabel =
-    typeSelect?.options[typeSelect.selectedIndex]?.textContent?.trim() || "";
+
+  const name = sanitizeField(nameInput?.value, 80);
+  const phoneRaw = sanitizeField(phoneInput?.value, 16);
+  const date = sanitizeField(dateInput?.value, 12);
+
+  if (!name || !phoneRaw || !date) {
+    setFormError("errRequired");
+    if (!name) nameInput?.focus();
+    else if (!phoneRaw) phoneInput?.focus();
+    else dateInput?.focus();
+    return;
+  }
+
+  // Validate phone digits (10-digit Indian mobile or +91 / 0 prefixed 11-13 digits)
+  const digitsOnly = phoneRaw.replace(/\D/g, "");
+  if (digitsOnly.length < 10 || digitsOnly.length > 13 || /^0+$/.test(digitsOnly)) {
+    setFormError("errPhone");
+    phoneInput?.focus();
+    return;
+  }
+
+  // Validate date format & non-past local date
+  const todayIso = getLocalTodayIso();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < todayIso) {
+    setFormError("errDate");
+    dateInput?.focus();
+    return;
+  }
+
+  setFormError(null);
+
+  const eventLabel = sanitizeField(
+    typeSelect?.options[typeSelect.selectedIndex]?.textContent,
+    40
+  );
 
   const messageLines =
     currentLang === "mr"
       ? [
           "नमस्कार, वैभव मंगल कार्यालय बुकिंग चौकशी:",
           `नाव: ${name}`,
-          `मोबाईल: ${phone}`,
+          `मोबाईल: ${phoneRaw}`,
           `तारीख: ${date}`,
           `कार्यक्रम: ${eventLabel}`
         ]
       : [
           "Hello, Booking Enquiry for Vaibhav Mangal Karyalaya:",
           `Name: ${name}`,
-          `Mobile: ${phone}`,
+          `Mobile: ${phoneRaw}`,
           `Event Date: ${date}`,
           `Event Type: ${eventLabel}`
         ];
@@ -427,9 +574,7 @@ function handleEnquirySubmit(e) {
   }
 
   const modal = document.getElementById("enquiry-success-modal");
-  if (modal && !modal.open) {
-    modal.showModal();
-  }
+  openDialog(modal);
 
   e.target.reset();
 }
@@ -477,23 +622,97 @@ document.addEventListener("DOMContentLoaded", () => {
     revealPageCurtain();
   }
 
-  // Set minimum selectable date on event date picker to today
+  // Set minimum selectable date on event date picker to today (local timezone safe)
   const dateInput = document.getElementById("input-date");
   if (dateInput) {
-    const todayIso = new Date().toISOString().split("T")[0];
-    dateInput.setAttribute("min", todayIso);
+    dateInput.setAttribute("min", getLocalTodayIso());
   }
 
-  // Default to Marathi (as required), or restore explicit user choice if toggled earlier in session
-  setLanguage("mr");
+  // Marathi by default; restore within active tab session if visitor toggled language
+  let initialLang = "mr";
+  try {
+    const savedSessionLang = sessionStorage.getItem("vmk_lang");
+    if (savedSessionLang && translations[savedSessionLang]) {
+      initialLang = savedSessionLang;
+    }
+  } catch (_) {
+    /* Ignore restricted sessionStorage */
+  }
+  setLanguage(initialLang);
 
-  // Backdrop click-to-close on all dialogs
+  // Declarative Event Listeners (Strict CSP compliant — zero inline onclick/onsubmit)
+  document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetLang = btn.getAttribute("data-lang-btn");
+      if (targetLang) setLanguage(targetLang);
+    });
+  });
+
+  document.querySelectorAll("[data-open-dialog]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-open-dialog");
+      if (id) openDialog(document.getElementById(id));
+    });
+  });
+
+  document.querySelectorAll("[data-close-dialog]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-close-dialog");
+      if (id) closeDialog(document.getElementById(id));
+    });
+  });
+
+  document.querySelectorAll("[data-drawer-link]").forEach((link) => {
+    link.addEventListener("click", () => {
+      closeDialog(document.getElementById("mobile-drawer"));
+    });
+  });
+
+  document.querySelectorAll("[data-preselect-event]").forEach((link) => {
+    link.addEventListener("click", () => {
+      const evType = link.getAttribute("data-preselect-event");
+      if (evType) preselectEvent(evType);
+    });
+  });
+
+  document.querySelectorAll("[data-gallery-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cat = btn.getAttribute("data-gallery-tab");
+      if (cat) filterGallery(cat);
+    });
+  });
+
+  document.querySelectorAll("[data-lightbox-index]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number.parseInt(btn.getAttribute("data-lightbox-index") || "0", 10);
+      if (!Number.isNaN(idx)) openLightbox(idx);
+    });
+  });
+
+  document.querySelectorAll("[data-lightbox-step]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const step = Number.parseInt(btn.getAttribute("data-lightbox-step") || "0", 10);
+      if (step !== 0 && !Number.isNaN(step)) stepLightbox(step);
+    });
+  });
+
+  const enquiryForm = document.getElementById("enquiry-form");
+  if (enquiryForm) {
+    enquiryForm.addEventListener("submit", handleEnquirySubmit);
+    enquiryForm.addEventListener("input", () => {
+      const errEl = document.getElementById("form-error");
+      if (errEl && !errEl.hidden) setFormError(null);
+    });
+  }
+
+  // Backdrop click-to-close & scroll-lock cleanup on Escape / native close
   document.querySelectorAll("dialog").forEach((dialog) => {
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) {
-        dialog.close();
+        closeDialog(dialog);
       }
     });
+    dialog.addEventListener("close", syncModalScrollLock);
   });
 
   // Keyboard navigation & Touch swipe inside Lightbox
@@ -530,7 +749,8 @@ document.addEventListener("DOMContentLoaded", () => {
     );
   }
 
-  // Translucent navbar state, GPU hero banner parallax, hairline scroll progress & active spy
+  // Translucent navbar state, desktop-only GPU hero parallax, & active section spy
+  // Mobile touch-scroll runs with ZERO DOM writes during 99.9% of scrolling!
   const header = document.getElementById("site-header");
   const heroSection = document.getElementById("home");
   const parallaxTrack = document.getElementById("hero-parallax-track");
@@ -539,16 +759,24 @@ document.addEventListener("DOMContentLoaded", () => {
   const navLinks = document.querySelectorAll(".nav-link");
   const sections = document.querySelectorAll("main section[id]");
 
-  // Cache layout metrics on resize so scroll loop NEVER reads offsetHeight/scrollHeight (zero forced reflow)
+  const supportsCssScrollTimeline = Boolean(
+    window.CSS && typeof window.CSS.supports === "function" && window.CSS.supports("animation-timeline", "scroll()")
+  );
+  const isDesktopPointer = Boolean(
+    window.matchMedia && window.matchMedia("(min-width: 1024px) and (hover: hover) and (pointer: fine)").matches
+  );
+
   let heroHeight = heroSection ? heroSection.offsetHeight : window.innerHeight;
   let maxDocScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
-  let headerThreshold = Math.max(Math.min(heroHeight * 0.72, heroHeight - 96), 64);
-  const enableParallax = !prefersReducedMotion && !isLowEnd && Boolean(parallaxTrack);
+  let headerThreshold = Math.max(Math.min(heroHeight * 0.68, heroHeight - 84), 56);
+  let isHeaderScrolled = null;
+  const enableParallax = isDesktopPointer && !prefersReducedMotion && !isLowEnd && Boolean(parallaxTrack);
+  const needJsProgress = Boolean(progressBar) && !supportsCssScrollTimeline;
 
   const refreshScrollMetrics = () => {
     heroHeight = heroSection ? heroSection.offsetHeight : window.innerHeight;
     maxDocScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
-    headerThreshold = Math.max(Math.min(heroHeight * 0.72, heroHeight - 96), 64);
+    headerThreshold = Math.max(Math.min(heroHeight * 0.68, heroHeight - 84), 56);
   };
   window.addEventListener("resize", refreshScrollMetrics, { passive: true });
   window.addEventListener("load", refreshScrollMetrics, { once: true });
@@ -557,25 +785,24 @@ document.addEventListener("DOMContentLoaded", () => {
   const updateScrollState = () => {
     const y = window.scrollY;
 
-    // 1. Switch translucent navbar from deep maroon/banner-tint to warm translucent ivory past hero
-    if (header) {
-      header.classList.toggle("is-scrolled", y > headerThreshold);
+    // 1. Toggle navbar class ONLY when crossing threshold boundary
+    const nextScrolled = y > headerThreshold;
+    if (header && nextScrolled !== isHeaderScrolled) {
+      isHeaderScrolled = nextScrolled;
+      header.classList.toggle("is-scrolled", nextScrolled);
     }
 
-    // 2. Quiet, silky GPU parallax on hero banner while hero is within viewport
-    if (enableParallax && y <= heroHeight * 1.15) {
-      // Gentle 0.22x factor on desktop, lighter 0.14x on mobile, clamped cleanly within -9% bleed
-      const factor = window.innerWidth < 768 ? 0.14 : 0.22;
-      const maxShift = heroHeight * 0.085;
-      const shiftY = Math.min(y * factor, maxShift);
+    // 2. Desktop-only GPU parallax (never runs on mobile touch screens)
+    if (enableParallax && y <= heroHeight * 1.1) {
+      const shiftY = Math.min(y * 0.2, heroHeight * 0.075);
       parallaxTrack.style.transform = `translate3d(0, ${shiftY.toFixed(1)}px, 0)`;
       if (toranTrack) {
         toranTrack.style.transform = `translate3d(0, ${(shiftY * 0.35).toFixed(1)}px, 0)`;
       }
     }
 
-    // 3. Hairline antique-gold scroll progress bar
-    if (progressBar) {
+    // 3. Fallback JS scroll progress bar ONLY if browser lacks native CSS animation-timeline: scroll()
+    if (needJsProgress) {
       const ratio = Math.min(Math.max(y / maxDocScroll, 0), 1);
       progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
     }
@@ -584,6 +811,15 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const onScroll = () => {
+    // Fast-path for mobile browsers with native CSS scroll-timeline: zero rAF unless crossing header threshold!
+    if (!enableParallax && !needJsProgress) {
+      const nextScrolled = window.scrollY > headerThreshold;
+      if (nextScrolled !== isHeaderScrolled && header) {
+        isHeaderScrolled = nextScrolled;
+        header.classList.toggle("is-scrolled", nextScrolled);
+      }
+      return;
+    }
     if (!scrollTicking) {
       scrollTicking = true;
       requestAnimationFrame(updateScrollState);
