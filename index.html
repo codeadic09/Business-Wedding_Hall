@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>वैभव मंगल कार्यालय — विवाह हॉल आणि केटरिंग | चाळीसगाव</title>
+  <meta name="description" content="चाळीसगाव, भडगाव रोड येथील वैभव मंगल कार्यालय — २००० पाहुण्यांच्या क्षमतेचा भव्य विवाह हॉल आणि अस्सल महाराष्ट्रीयन केटरिंग सेवा.">
+  <meta name="theme-color" content="#4B0010">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="mr_IN">
+  <meta property="og:locale:alternate" content="en_IN">
+  <meta property="og:title" content="वैभव मंगल कार्यालय — विवाह हॉल आणि केटरिंग">
+  <meta property="og:description" content="शाही विवाहसोहळा आणि रुचकर मेजवानीसाठी एक खास ठिकाण — चाळीसगाव, भडगाव रोड, जि. जळगाव, महाराष्ट्र.">
+  <meta property="og:image" content="images/real/banner.jpg">
+
+  <!-- Auspicious Lamp SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='10' fill='%234B0010'/%3E%3Ccircle cx='20' cy='20' r='15.5' stroke='%23C5A059' stroke-width='1.1' stroke-opacity='0.55'/%3E%3Cpath d='M20 8C21.8 12.2 23.8 14.5 23.8 16.8C23.8 19 22.1 20.6 20 20.6C17.9 20.6 16.2 19 16.2 16.8C16.2 14.5 18.2 12.2 20 8Z' fill='%23C5A059'/%3E%3Cpath d='M12.5 23.5H27.5L25.2 27.2H14.8L12.5 23.5Z' fill='%23FCF8F1'/%3E%3Cpath d='M17.8 27.2V31H22.2V27.2' stroke='%23FCF8F1' stroke-width='1.4'/%3E%3Cpath d='M14.5 32H25.5' stroke='%23C5A059' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Preload Hero Banner Image & Connect Fonts -->
+  <link rel="preload" as="image" href="images/real/banner.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stitch Tailwind Design Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#9E7B36',
+            'accent-bright': '#C5A059',
+            'champagne': '#F3E9D7',
+            'on-champagne': '#3B2818',
+            'light-primary': '#4B0010',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#6B1422',
+            'light-on-primary-container': '#F9E6E8',
+            'light-secondary': '#7A5835',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#EFE2CC',
+            'light-on-secondary-container': '#3B2818',
+            'light-background': '#FCF8F1',
+            'light-on-background': '#231919',
+            'light-surface': '#FCF8F1',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F8F2E7',
+            'light-surface-container': '#F3EADB',
+            'light-surface-container-high': '#EAE0CE',
+            'light-surface-container-highest': '#E1D5C0',
+            'light-on-surface': '#231919',
+            'light-on-surface-variant': '#5C4946',
+            'light-outline': '#8C766E',
+            'light-outline-variant': '#D8C9B8',
+            'light-error': '#BA1A1A',
+            'light-on-error': '#FFFFFF',
+            'dark-primary': '#F5C6C9',
+            'dark-on-primary': '#4B0010',
+            'dark-primary-container': '#6B1422',
+            'dark-on-primary-container': '#F9E6E8',
+            'dark-secondary': '#DFC39B',
+            'dark-on-secondary': '#3B2818',
+            'dark-secondary-container': '#533E24',
+            'dark-on-secondary-container': '#F3E9D7',
+            'dark-background': '#1A1111',
+            'dark-on-background': '#F5EDE0',
+            'dark-surface': '#1A1111',
+            'dark-surface-container-lowest': '#140C0C',
+            'dark-surface-container-low': '#241919',
+            'dark-surface-container': '#2D1F20',
+            'dark-surface-container-high': '#382829',
+            'dark-surface-container-highest': '#443233',
+            'dark-on-surface': '#F5EDE0',
+            'dark-on-surface-variant': '#D8C9B8',
+            'dark-outline': '#A49088',
+            'dark-outline-variant': '#5C4946',
+            'dark-error': '#FFB4AB',
+            'dark-on-error': '#690005',
+          },
+          borderRadius: {
+            'none': '0px',
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'gutter-2xl': '48px',
+            'section': '80px',
+            'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"Noto Serif Devanagari"', 'Georgia', 'serif'],
+            'headline': ['"Noto Serif Devanagari"', 'Georgia', 'serif'],
+            'title': ['"Noto Sans Devanagari"', 'sans-serif'],
+            'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+            'label': ['"Noto Sans Devanagari"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-lg': ['56px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['40px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-md': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+            'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '180ms',
+            'surface-enter': '420ms',
+            'surface-exit': '240ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+            'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (JSON-LD EventVenue — Verified Details from Visiting Card) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EventVenue",
+    "name": "वैभव मंगल कार्यालय (Vaibhav Mangal Karyalaya)",
+    "description": "सर्व प्रकारच्या शुभकार्यासाठी सर्व सुविधायुक्त केटरिंग पॅकेजसह प्रशस्त व सुसज्ज २००० पाहुण्यांच्या क्षमतेचा विवाह हॉल.",
+    "maximumAttendeeCapacity": 2000,
+    "telephone": ["+91-9422781260", "+91-9096177737"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "भडगाव रोड (Bhadgaon Road)",
+      "addressLocality": "Chalisgaon, Dist. Jalgaon",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "image": "images/real/banner.jpg"
+  }
+  </script>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Cinematic Opening Curtain Veil (Pure Opacity Fade, Non-Blocking, Low-End Safe) -->
+  <div id="page-curtain" aria-hidden="true"></div>
+
+  <!-- Reusable Crisp Inline SVG Icon Sprite (Zero Icon-Font Layout Shift) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M4 7h16M4 12h16M4 17h16"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M18 6 6 18M6 6l12 12"/>
+    </symbol>
+    <symbol id="icon-arrow-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-verified" viewBox="0 0 24 24" fill="currentColor">
+      <path d="m23 12-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12Zm-12.91 4.72-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35Z"/>
+    </symbol>
+    <symbol id="icon-sell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42l-8.704-8.704Z"/>
+      <circle cx="7.5" cy="7.5" r="1.25" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-workspace-premium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="9" r="6"/>
+      <path d="M8.5 14.2 7 22l5-2.6L17 22l-1.5-7.8"/>
+      <path d="m12 6.2.8 1.7 1.9.3-1.4 1.3.3 1.9-1.6-.9-1.6.9.3-1.9-1.4-1.3 1.9-.3.8-1.7Z"/>
+    </symbol>
+    <symbol id="icon-groups" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+      <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+    </symbol>
+    <symbol id="icon-restaurant" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 2v7c0 1.66 1.34 3 3 3h1v10"/>
+      <path d="M7 2v20"/>
+      <path d="M11 2v7c0 1.66-1.34 3-3 3H7"/>
+      <path d="M18 2v20"/>
+      <path d="M18 14h-3V6a4 4 0 0 1 3-3.87"/>
+    </symbol>
+    <symbol id="icon-spa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 4c2.8 2.8 4.2 6.2 3.8 9.8A7.5 7.5 0 0 1 12 20a7.5 7.5 0 0 1-3.8-6.2C7.8 10.2 9.2 6.8 12 4Z"/>
+      <path d="M12 20c-4.5 0-8.2-3.2-9-8 3.2.2 5.8 1.6 7.5 4"/>
+      <path d="M12 20c4.5 0 8.2-3.2 9-8-3.2.2-5.8 1.6-7.5 4"/>
+    </symbol>
+    <symbol id="icon-celebration" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v3m0 12v3M3 12h3m12 0h3m-2.6-6.4-2.1 2.1M7.7 16.3l-2.1 2.1m0-12.8 2.1 2.1m8.6 8.6 2.1 2.1"/>
+      <circle cx="12" cy="12" r="3"/>
+    </symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m15 18-6-6 6-6"/>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9 18 6-6-6-6"/>
+    </symbol>
+    <symbol id="icon-location" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="icon-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/>
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm.01 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.22 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29Z"/>
+    </symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m22 2-7 20-4-9-9-4 20-7Z"/>
+      <path d="M22 2 11 13"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/>
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+    </symbol>
+  </svg>
+
+  <!-- Sticky Translucent Navigation (Blends with Banner Image at Top -> Translucent Warm Ivory on Scroll) -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-40 transition-all duration-surface-enter ease-surface-enter">
+    <div class="header-inner max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-sm md:gap-gutter-md">
+      <!-- Brand Mark -->
+      <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+        <svg class="brand-logo-icon w-8 h-8 shrink-0 transition-colors duration-state-change" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.45"></circle>
+          <path class="auspicious-pulse" d="M20 7C21.8 11.5 24 14 24 16.5C24 18.8 22.2 20.5 20 20.5C17.8 20.5 16 18.8 16 16.5C16 14 18.2 11.5 20 7Z" fill="#C5A059"></path>
+          <path d="M12 23.5H28L25.5 27.5H14.5L12 23.5Z" fill="currentColor"></path>
+          <path d="M17.5 27.5V31.5H22.5V27.5" stroke="currentColor" stroke-width="1.5"></path>
+          <path d="M14 32.5H26" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span data-i18n="brandName" class="brand-title font-headline text-title-md leading-tight transition-colors duration-state-change">वैभव मंगल कार्यालय</span>
+          <span data-i18n="brandSub" class="brand-subtitle font-label text-label-sm transition-colors duration-state-change">चाळीसगाव, महाराष्ट्र</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#home" data-i18n="navHome" class="nav-link is-active font-label text-label-lg transition-colors duration-state-change">मुख्यपृष्ठ</a>
+        <a href="#about" data-i18n="navAbout" class="nav-link font-label text-label-lg transition-colors duration-state-change">आमच्याबद्दल</a>
+        <a href="#hall" data-i18n="navHall" class="nav-link font-label text-label-lg transition-colors duration-state-change">विवाह हॉल</a>
+        <a href="#catering" data-i18n="navCatering" class="nav-link font-label text-label-lg transition-colors duration-state-change">केटरिंग</a>
+        <a href="#gallery" data-i18n="navGallery" class="nav-link font-label text-label-lg transition-colors duration-state-change">गॅलरी</a>
+        <a href="#contact" data-i18n="navContact" class="nav-link font-label text-label-lg transition-colors duration-state-change">संपर्क</a>
+      </nav>
+
+      <!-- Language Switcher + Mobile Menu Trigger -->
+      <div class="flex items-center gap-gutter-sm">
+        <div role="group" aria-label="Language switcher" class="header-lang-group inline-flex items-center rounded-full p-1 transition-colors duration-state-change">
+          <button id="lang-mr" data-lang-btn="mr" type="button" aria-pressed="true" onclick="setLanguage('mr')" class="lang-pill-btn is-active px-3 py-1 rounded-full font-label text-label-md transition-colors duration-state-change">मराठी</button>
+          <button id="lang-en" data-lang-btn="en" type="button" aria-pressed="false" onclick="setLanguage('en')" class="lang-pill-btn px-3 py-1 rounded-full font-label text-label-md transition-colors duration-state-change">English</button>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" data-i18n-aria="ariaMenuOpen" aria-label="नेव्हिगेशन मेनू उघडा" onclick="document.getElementById('mobile-drawer').showModal()" class="header-menu-btn lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full transition-colors duration-state-change">
+          <svg class="w-[22px] h-[22px]" aria-hidden="true"><use href="#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Hairline Antique Gold Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-drawer" aria-labelledby="modal-drawer-title" class="w-80 max-w-[85vw] bg-light-surface text-light-on-surface border-l border-accent/30 p-gutter-xl shadow-2xl">
+    <header class="flex items-center justify-between mb-gutter-xl pb-gutter-md border-b border-light-outline-variant">
+      <h2 id="modal-drawer-title" data-i18n="brandName" class="font-headline text-title-lg text-light-primary">वैभव मंगल कार्यालय</h2>
+      <button type="button" data-i18n-aria="ariaMenuClose" aria-label="नेव्हिगेशन मेनू बंद करा" onclick="document.getElementById('mobile-drawer').close()" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors">
+        <svg class="w-5 h-5" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+    </header>
+    <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-lg">
+      <a href="#home" onclick="document.getElementById('mobile-drawer').close()" data-i18n="navHome" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">मुख्यपृष्ठ</a>
+      <a href="#about" onclick="document.getElementById('mobile-drawer').close()" data-i18n="navAbout" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">आमच्याबद्दल</a>
+      <a href="#hall" onclick="document.getElementById('mobile-drawer').close()" data-i18n="navHall" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">विवाह हॉल</a>
+      <a href="#catering" onclick="document.getElementById('mobile-drawer').close()" data-i18n="navCatering" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">केटरिंग</a>
+      <a href="#gallery" onclick="document.getElementById('mobile-drawer').close()" data-i18n="navGallery" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">गॅलरी</a>
+      <a href="#contact" onclick="document.getElementById('mobile-drawer').close()" data-i18n="navContact" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors">संपर्क</a>
+    </nav>
+  </dialog>
+
+  <main>
+    <!-- 1. Cinematic Full-Screen Hero Section (Real Banner.jpg with Parallax Layer) -->
+    <section id="home" class="hero-section relative min-h-screen flex items-end md:items-center pt-20 overflow-hidden bg-dark-surface">
+      <!-- GPU Parallax Wrapper + Supplied Wedding Hall Banner Photo -->
+      <div id="hero-parallax-track" class="hero-parallax-track" aria-hidden="true">
+        <img src="images/real/banner.jpg" data-i18n-alt="imgHeroAlt" alt="वैभव मंगल कार्यालय मुख्य विवाह मंडप आणि भव्य सजावट" width="1600" height="900" fetchpriority="high" decoding="async" class="hero-bg-image w-full h-full object-cover object-center">
+      </div>
+
+      <!-- Cinematic Maroon, Warm Charcoal & Soft Radial Vignette Overlays -->
+      <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/70 to-dark-surface/35"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-light-primary/70 via-light-primary/30 to-transparent"></div>
+      <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
+
+      <!-- Subtle Traditional Floral Toran Arch Accent (Top) -->
+      <div id="hero-toran-track" class="hero-toran-track absolute top-16 md:top-20 inset-x-0 pointer-events-none flex justify-center opacity-70" aria-hidden="true">
+        <svg class="w-full max-w-4xl h-8 md:h-10 text-accent-bright" viewBox="0 0 900 40" fill="none" preserveAspectRatio="none">
+          <path d="M0 2 Q112 32 225 6 Q337 32 450 8 Q562 32 675 6 Q787 32 900 2" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.7"></path>
+          <circle cx="112" cy="18" r="3" fill="currentColor"></circle>
+          <circle cx="337" cy="19" r="3" fill="currentColor"></circle>
+          <circle cx="450" cy="12" r="4" fill="currentColor"></circle>
+          <circle cx="562" cy="19" r="3" fill="currentColor"></circle>
+          <circle cx="787" cy="18" r="3" fill="currentColor"></circle>
+        </svg>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-xl py-gutter-2xl md:py-section">
+        <div class="max-w-2xl flex flex-col gap-gutter-md md:gap-gutter-lg">
+          <!-- Auspicious Location Eyebrow -->
+          <div class="hero-stagger hero-delay-1 inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-full bg-dark-surface/70 border border-accent-bright/50">
+            <span class="auspicious-pulse w-2 h-2 rounded-full bg-accent-bright" aria-hidden="true"></span>
+            <span data-i18n="heroLocation" class="font-label text-label-md text-champagne">चाळीसगाव, भडगाव रोड, महाराष्ट्र</span>
+          </div>
+
+          <h1 data-i18n="brandName" class="hero-stagger hero-delay-2 font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+            वैभव मंगल कार्यालय
+          </h1>
+
+          <p data-i18n="heroTagline" class="hero-stagger hero-delay-3 font-headline text-title-lg md:text-headline-md text-accent-bright text-balance">
+            "आपल्या शुभक्षणांचा सुंदर सोहळा..."
+          </p>
+
+          <p data-i18n="heroSupport" class="hero-stagger hero-delay-4 font-body text-body-lg text-champagne text-pretty max-w-xl">
+            शाही विवाहसोहळा आणि रुचकर मेजवानीसाठी एक खास ठिकाण.
+          </p>
+
+          <div class="hero-stagger hero-delay-5 hero-cta-group pt-gutter-sm flex flex-wrap items-center gap-gutter-sm sm:gap-gutter-md">
+            <a href="#contact" class="btn-cinematic inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg border border-accent-bright/60 shadow-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-bright transition-colors duration-state-change ease-state-change">
+              <span data-i18n="heroCta">बुकिंगसाठी संपर्क करा</span>
+              <svg class="w-5 h-5 text-accent-bright shrink-0" aria-hidden="true"><use href="#icon-arrow-forward"></use></svg>
+            </a>
+
+            <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-champagne text-on-champagne font-label text-label-lg border border-accent-bright/60 shadow-md hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <svg class="w-[18px] h-[18px] text-light-primary shrink-0" aria-hidden="true"><use href="#icon-verified"></use></svg>
+              <span data-i18n="heroDiscountPill">सवलतीचे दर व दर्जेदार सेवा</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upfront Highlight Band: Family Discounted Rates & Quality Service -->
+    <section aria-label="Discounted Rates and Quality Service" class="bg-light-primary text-light-on-primary border-y border-accent-bright/40">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg md:py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <div class="lg:col-span-4 flex items-start gap-gutter-md">
+          <svg class="w-7 h-7 text-accent-bright shrink-0 mt-0.5" aria-hidden="true"><use href="#icon-sell"></use></svg>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-i18n="frontDiscountTitle" class="font-headline text-title-md text-accent-bright">कुटुंब व सर्व कार्यक्रमांसाठी सवलतीचे दर</span>
+            <span data-i18n="frontDiscountSub" class="font-body text-body-md text-champagne">लग्न आणि कौटुंबिक समारंभांसाठी खास पॅकेजेस उपलब्ध.</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex items-start gap-gutter-md lg:border-l lg:border-accent-bright/25 lg:pl-gutter-xl">
+          <svg class="w-7 h-7 text-accent-bright shrink-0 mt-0.5" aria-hidden="true"><use href="#icon-workspace-premium"></use></svg>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-i18n="frontQualityTitle" class="font-headline text-title-md text-accent-bright">पारदर्शक शुल्क व उत्तम दर्जाची सेवा</span>
+            <span data-i18n="frontQualitySub" class="font-body text-body-md text-champagne">प्रशस्त हॉल, स्वच्छता, सुसज्ज सजावट आणि रुचकर केटरिंगचा संपूर्ण ताळमेळ.</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3 flex lg:justify-end">
+          <a href="#contact" class="btn-cinematic w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-champagne text-on-champagne font-label text-label-lg border border-accent-bright hover:bg-light-surface transition-colors duration-state-change">
+            <span data-i18n="discountTagCta">आत्ताच संपर्क करा</span>
+            <svg class="w-[18px] h-[18px] text-light-primary" aria-hidden="true"><use href="#icon-arrow-forward"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="cv-section relative py-gutter-2xl md:py-section bg-light-surface overflow-hidden">
+      <!-- Subtle Rangoli Watermark -->
+      <svg class="absolute -right-24 top-12 w-96 h-96 text-accent opacity-[0.06] pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="90" stroke="currentColor" stroke-width="1"></circle>
+        <circle cx="100" cy="100" r="65" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"></circle>
+        <path d="M100 10 L115 85 L190 100 L115 115 L100 190 L85 115 L10 100 L85 85 Z" stroke="currentColor" stroke-width="1"></path>
+      </svg>
+
+      <div class="reveal-on-scroll max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-center">
+        <!-- Arched Editorial Photo (Real Ganpati.jpg — Auspicious Venue Altar) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="cinematic-frame relative w-full max-w-md p-gutter-sm border border-accent/40 arch-frame bg-light-surface-container-low overflow-hidden">
+            <div class="overflow-hidden arch-frame">
+              <img src="images/real/ganpati.jpg" data-i18n-alt="imgAboutAlt" alt="वैभव मंगल कार्यालय श्री गणेश मूर्ती व मयूर स्तंभ सजावट" width="960" height="720" loading="lazy" decoding="async" class="cinematic-photo w-full aspect-[4/5] object-cover object-center arch-frame">
+            </div>
+          </div>
+        </div>
+
+        <!-- Concise Editorial Copy -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="eyebrow-line h-px w-10 bg-accent" aria-hidden="true"></span>
+            <span data-i18n="aboutEyebrow" class="font-label text-label-md text-light-secondary">आमच्याबद्दल</span>
+          </div>
+
+          <h2 data-i18n="aboutHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+            आनंदाच्या क्षणांसाठी खास ठिकाण
+          </h2>
+
+          <p data-i18n="aboutLine1" class="font-body text-body-lg text-light-on-surface text-pretty max-w-prose">
+            चाळीसगाव, भडगाव रोड येथे स्थित वैभव मंगल कार्यालय हे आपल्या कुटुंबातील प्रत्येक मंगल कार्याला एक अविस्मरणीय व शाही स्वरूप देणारे ठिकाण आहे.
+          </p>
+
+          <p data-i18n="aboutLine2" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+            भव्य आसनव्यवस्था, परंपरा जपणारे आदरातिथ्य आणि चविष्ट मेजवानी यांच्या संगमातून आम्ही आपला सोहळा अधिक समृद्ध करतो.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Wedding Hall Section -->
+    <section id="hall" class="cv-section py-gutter-2xl md:py-section bg-light-surface-container-low border-y border-light-outline-variant/60">
+      <div class="reveal-on-scroll max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="eyebrow-line h-px w-10 bg-accent" aria-hidden="true"></span>
+              <span data-i18n="hallEyebrow" class="font-label text-label-md text-light-secondary">विवाह हॉल</span>
+            </div>
+            <h2 data-i18n="hallHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+              तुमच्या स्वप्नातील विवाहसोहळा
+            </h2>
+          </div>
+
+          <!-- Verified Capacity & Discounted Rates Tag -->
+          <div class="flex flex-wrap items-center gap-gutter-sm sm:gap-gutter-md self-start md:self-auto w-full sm:w-auto">
+            <div class="flex-1 sm:flex-initial inline-flex items-center gap-gutter-md px-gutter-md sm:px-gutter-lg py-gutter-md rounded-xl bg-champagne border border-accent/40">
+              <svg class="w-6 h-6 text-light-primary shrink-0" aria-hidden="true"><use href="#icon-groups"></use></svg>
+              <div class="flex flex-col">
+                <span data-i18n="hallCapacityValue" class="font-headline text-title-md sm:text-title-lg text-light-primary tabular-nums">२००० पाहुण्यांची क्षमता</span>
+                <span data-i18n="hallCapacityLabel" class="font-label text-label-sm text-on-champagne">भव्य व प्रशस्त विवाह सभागृह</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn-cinematic inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-xl bg-light-primary text-light-on-primary border border-accent-bright/40 hover:bg-light-primary-container transition-colors duration-state-change">
+              <svg class="w-5 h-5 text-accent-bright shrink-0" aria-hidden="true"><use href="#icon-sell"></use></svg>
+              <div class="flex flex-col">
+                <span data-i18n="discountTagTitle" class="font-label text-label-lg text-light-on-primary">सवलतीचे दर</span>
+                <span data-i18n="discountTagCta" class="font-label text-label-sm text-accent-bright">आत्ताच संपर्क करा</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Large Cinematic Hall Photograph (Real Decorative.webp Full Hall & Stage View) -->
+        <div class="cinematic-frame relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface">
+          <div class="overflow-hidden">
+            <img src="images/real/decorative.webp" data-i18n-alt="imgHallAlt" alt="वैभव मंगल कार्यालय २००० पाहुण्यांच्या क्षमतेचा भव्य विवाह हॉल आणि आसनव्यवस्था" width="1360" height="765" loading="lazy" decoding="async" class="cinematic-photo w-full aspect-[16/9] md:aspect-[21/9] object-cover">
+          </div>
+          <div class="relative bg-dark-surface/95 px-gutter-md sm:px-gutter-lg py-gutter-md sm:py-gutter-lg md:px-gutter-xl flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm sm:gap-gutter-md border-t border-accent/30">
+            <p data-i18n="hallDesc" class="font-body text-body-md sm:text-body-lg text-light-on-primary max-w-xl">
+              भव्य व्यासपीठ, आकर्षक सजावट आणि २००० पाहुण्यांसाठी सुसज्ज बैठक व्यवस्था.
+            </p>
+            <span data-i18n="hallLocationBadge" class="font-label text-label-md text-accent-bright shrink-0">चाळीसगाव, भडगाव रोड</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Catering Section (Services & Culinary Showcase) -->
+    <section id="catering" class="cv-section py-gutter-2xl md:py-section bg-light-surface">
+      <div class="reveal-on-scroll max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-center">
+        <!-- Editorial Content & Categories -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="eyebrow-line h-px w-10 bg-accent" aria-hidden="true"></span>
+            <span data-i18n="cateringEyebrow" class="font-label text-label-md text-light-secondary">केटरिंग</span>
+          </div>
+
+          <h2 data-i18n="cateringHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+            चवीतून जपलेली परंपरा
+          </h2>
+
+          <p data-i18n="cateringIntro" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            अस्सल महाराष्ट्रीयन चव आणि सात्त्विक पाहुणचाराची परंपरा.
+          </p>
+
+          <!-- Three Simple Categories -->
+          <ul class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+            <li class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-i18n="cat1" class="font-headline text-title-md text-light-on-surface">पारंपरिक महाराष्ट्रीयन जेवण</span>
+              <svg class="w-5 h-5 text-accent shrink-0" aria-hidden="true"><use href="#icon-restaurant"></use></svg>
+            </li>
+            <li class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-i18n="cat2" class="font-headline text-title-md text-light-on-surface">शाकाहारी मेजवानी</span>
+              <svg class="w-5 h-5 text-accent shrink-0" aria-hidden="true"><use href="#icon-spa"></use></svg>
+            </li>
+            <li class="py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-i18n="cat3" class="font-headline text-title-md text-light-on-surface">लग्न आणि समारंभ केटरिंग</span>
+              <svg class="w-5 h-5 text-accent shrink-0" aria-hidden="true"><use href="#icon-celebration"></use></svg>
+            </li>
+          </ul>
+
+          <div class="pt-gutter-sm">
+            <a href="#contact" onclick="preselectEvent('catering')" class="btn-cinematic w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-champagne text-on-champagne font-label text-label-lg border border-accent/50 hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change ease-state-change">
+              <span data-i18n="cateringCta">मेन्यू आणि चौकशी</span>
+              <svg class="w-5 h-5 text-light-primary" aria-hidden="true"><use href="#icon-arrow-forward"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Real Venue & Event Setup Photography (Replaces AI Food Placeholders) -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md sm:gap-gutter-lg items-center">
+          <div class="cinematic-frame rounded-xl overflow-hidden border border-accent/25 bg-light-surface-container-low sm:mt-gutter-xl">
+            <img src="images/real/decorative2.webp" data-i18n-alt="imgCat1Alt" alt="वैभव मंगल कार्यालय समारंभ व पॅकेज व्यवस्था" width="1360" height="764" loading="lazy" decoding="async" class="cinematic-photo stagger-1 w-full aspect-[4/5] object-cover">
+          </div>
+          <div class="cinematic-frame rounded-xl overflow-hidden border border-accent/25 bg-light-surface-container-low">
+            <img src="images/real/simple.webp" data-i18n-alt="imgCat2Alt" alt="वैभव मंगल कार्यालय प्रशस्त पाहुणचार व आसनव्यवस्था" width="1040" height="780" loading="lazy" decoding="async" class="cinematic-photo stagger-2 w-full aspect-[4/5] object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Gallery Section: Real Photographs Grouped into Decorative & Simple Sections -->
+    <section id="gallery" class="cv-section py-gutter-2xl md:py-section bg-light-surface-container-low border-t border-light-outline-variant/60">
+      <div class="reveal-on-scroll max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Section Heading & Filter Pills -->
+        <div class="flex flex-col gap-gutter-md items-center text-center">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="eyebrow-line eyebrow-line-center h-px w-8 bg-accent" aria-hidden="true"></span>
+            <span data-i18n="galleryEyebrow" class="font-label text-label-md text-light-secondary">गॅलरी</span>
+            <span class="eyebrow-line eyebrow-line-center h-px w-8 bg-accent" aria-hidden="true"></span>
+          </div>
+          <h2 data-i18n="galleryHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+            आठवणींचे सुंदर क्षण
+          </h2>
+
+          <!-- Filter Tabs: All / Decorative / Simple -->
+          <div role="tablist" aria-label="Gallery categories" class="gallery-filter-bar mt-0.5">
+            <button type="button" role="tab" aria-selected="true" data-gallery-tab="all" onclick="filterGallery('all')" data-i18n="galTabAll" class="gallery-tab-btn is-active">सर्व फोटो</button>
+            <button type="button" role="tab" aria-selected="false" data-gallery-tab="decorative" onclick="filterGallery('decorative')" data-i18n="galTabDecorative" class="gallery-tab-btn">आकर्षक सजावट (Decorative)</button>
+            <button type="button" role="tab" aria-selected="false" data-gallery-tab="simple" onclick="filterGallery('simple')" data-i18n="galTabSimple" class="gallery-tab-btn">प्रशस्त व साधी मांडणी (Simple)</button>
+          </div>
+        </div>
+
+        <!-- Sub-section A: Decorative Setup (Banner + Decorative + Decorative1 + Decorative2 + Ganpati) -->
+        <div id="gallery-group-decorative" data-gallery-group="decorative" class="gallery-group flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-xs pb-gutter-sm border-b border-accent/25">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+              <h3 data-i18n="galDecorativeTitle" class="font-headline text-title-lg text-light-primary">आकर्षक सजावट व भव्य व्यासपीठ</h3>
+            </div>
+            <span data-i18n="galDecorativeSub" class="font-label text-label-md text-light-secondary">शाही मंडप, फुलांची आरास आणि आकर्षक प्रकाशयोजना</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-gutter-md md:gap-gutter-lg">
+            <!-- Banner Stage Showcase -->
+            <button type="button" onclick="openLightbox(0)" aria-label="View decorative stage banner" class="cinematic-frame sm:col-span-2 md:col-span-7 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/banner.jpg" data-i18n-alt="imgHeroAlt" alt="वैभव मंगल कार्यालय मुख्य विवाह मंडप आणि भव्य सजावट" width="1600" height="900" loading="lazy" decoding="async" class="cinematic-photo stagger-1 w-full aspect-[16/9] object-cover">
+            </button>
+
+            <!-- Decorative Full Hall View -->
+            <button type="button" onclick="openLightbox(1)" aria-label="View decorative hall seating and stage" class="cinematic-frame md:col-span-5 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/decorative.webp" data-i18n-alt="imgDeco1Alt" alt="सजवलेले विवाह सभागृह आणि भव्य आसनव्यवस्था" width="1360" height="765" loading="lazy" decoding="async" class="cinematic-photo stagger-2 w-full h-full aspect-[16/9] md:aspect-auto object-cover">
+            </button>
+
+            <!-- Decorative1 Hall Carpet & Seating -->
+            <button type="button" onclick="openLightbox(2)" aria-label="View decorative hall aisle and seating" class="cinematic-frame md:col-span-4 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/decorative1.webp" data-i18n-alt="imgDeco2Alt" alt="सुसज्ज आसनव्यवस्था व रेड कार्पेट मांडणी" width="1360" height="765" loading="lazy" decoding="async" class="cinematic-photo stagger-1 w-full aspect-[16/10] object-cover">
+            </button>
+
+            <!-- Decorative2 Pink & Gold Draping -->
+            <button type="button" onclick="openLightbox(3)" aria-label="View festive pink and gold hall decoration" class="cinematic-frame md:col-span-4 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/decorative2.webp" data-i18n-alt="imgDeco3Alt" alt="आकर्षक मंडप पडदे आणि रंगीत विद्युत रोषणाई" width="1360" height="764" loading="lazy" decoding="async" class="cinematic-photo stagger-2 w-full aspect-[16/10] object-cover">
+            </button>
+
+            <!-- Ganpati Auspicious Entrance Decor -->
+            <button type="button" onclick="openLightbox(4)" aria-label="View auspicious Ganpati and peacock pillar decor" class="cinematic-frame sm:col-span-2 md:col-span-4 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/ganpati.jpg" data-i18n-alt="imgAboutAlt" alt="श्री गणेश मूर्ती व मयूर स्तंभ मंगल सजावट" width="960" height="720" loading="lazy" decoding="async" class="cinematic-photo stagger-3 w-full aspect-[16/10] object-cover">
+            </button>
+          </div>
+        </div>
+
+        <!-- Sub-section B: Simple Hall Setup (Simple + Simple1 + Simple2 + Simple3) -->
+        <div id="gallery-group-simple" data-gallery-group="simple" class="gallery-group flex flex-col gap-gutter-md pt-gutter-sm">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-xs pb-gutter-sm border-b border-accent/25">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2 h-2 rounded-full bg-light-primary" aria-hidden="true"></span>
+              <h3 data-i18n="galSimpleTitle" class="font-headline text-title-lg text-light-primary">प्रशस्त सभागृह व साधी मांडणी</h3>
+            </div>
+            <span data-i18n="galSimpleSub" class="font-label text-label-md text-light-secondary">स्वच्छ, हवेशीर हॉल आणि सर्व कौटुंबिक कार्यक्रमांसाठी सुटसुटीत व्यवस्था</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-gutter-md md:gap-gutter-lg">
+            <!-- Simple.webp Canopy & Gold Bow Seating -->
+            <button type="button" onclick="openLightbox(5)" aria-label="View simple hall canopy and chair setup" class="cinematic-frame md:col-span-6 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/simple.webp" data-i18n-alt="imgSimp1Alt" alt="सुबक छत पडदे आणि नीटनेटकी खुर्ची मांडणी" width="1040" height="780" loading="lazy" decoding="async" class="cinematic-photo stagger-1 w-full aspect-[4/3] object-cover">
+            </button>
+
+            <!-- Simple3.jpg Clean Floral Stage -->
+            <button type="button" onclick="openLightbox(6)" aria-label="View clean traditional floral stage" class="cinematic-frame md:col-span-6 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/simple3.jpg" data-i18n-alt="imgSimp4Alt" alt="पारंपरिक फुलांची माळ आणि सुटसुटीत व्यासपीठ" width="1600" height="1200" loading="lazy" decoding="async" class="cinematic-photo stagger-2 w-full aspect-[4/3] object-cover">
+            </button>
+
+            <!-- Simple1.jpg Bright Airy Hall -->
+            <button type="button" onclick="openLightbox(7)" aria-label="View spacious airy hall seating" class="cinematic-frame md:col-span-6 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/simple1.jpg" data-i18n-alt="imgSimp2Alt" alt="प्रशस्त व हवेशीर दुमजली गॅलरी असलेले मुख्य सभागृह" width="1600" height="1200" loading="lazy" decoding="async" class="cinematic-photo stagger-3 w-full aspect-[4/3] object-cover">
+            </button>
+
+            <!-- Simple2.jpg Spacious Hall & Golden Backdrop -->
+            <button type="button" onclick="openLightbox(8)" aria-label="View hall layout with golden stage backdrop" class="cinematic-frame md:col-span-6 group relative rounded-xl overflow-hidden border border-accent/30 bg-dark-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/simple2.jpg" data-i18n-alt="imgSimp3Alt" alt="कौटुंबिक समारंभांसाठी प्रशस्त आसनव्यवस्था व व्यासपीठ" width="1600" height="1200" loading="lazy" decoding="async" class="cinematic-photo stagger-4 w-full aspect-[4/3] object-cover">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Screen Image Viewer Lightbox -->
+    <dialog id="gallery-lightbox" aria-label="Full-screen image viewer" class="m-auto bg-transparent p-gutter-sm sm:p-gutter-md max-w-5xl w-full border-0 focus:outline-none">
+      <div class="relative flex flex-col items-center gap-gutter-sm sm:gap-gutter-md">
+        <div class="w-full flex items-center justify-between px-1">
+          <span id="lightbox-counter" class="px-3 py-1 rounded-full bg-dark-surface/80 text-champagne border border-accent/40 font-label text-label-md tabular-nums">1 / 4</span>
+          <button type="button" data-i18n-aria="ariaLightboxClose" aria-label="फोटो बंद करा" onclick="document.getElementById('gallery-lightbox').close()" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface text-light-on-surface border border-accent/50 hover:bg-champagne transition-colors duration-state-change">
+            <svg class="w-[22px] h-[22px]" aria-hidden="true"><use href="#icon-close"></use></svg>
+          </button>
+        </div>
+
+        <div class="lightbox-stage relative w-full flex items-center justify-center gap-gutter-sm">
+          <button type="button" data-i18n-aria="ariaLightboxPrev" aria-label="मागील फोटो" onclick="stepLightbox(-1)" class="lightbox-nav-btn lightbox-nav-prev inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface text-light-on-surface border border-accent/50 hover:bg-champagne shrink-0 transition-colors duration-state-change">
+            <svg class="w-[22px] h-[22px]" aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+          </button>
+
+          <img id="lightbox-img" src="images/real/banner.jpg" alt="Gallery preview" class="max-h-[75vh] w-auto max-w-[calc(100%-6.5rem)] sm:max-w-full rounded-xl object-contain border border-accent/40 shadow-2xl bg-dark-surface">
+
+          <button type="button" data-i18n-aria="ariaLightboxNext" aria-label="पुढील फोटो" onclick="stepLightbox(1)" class="lightbox-nav-btn lightbox-nav-next inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface text-light-on-surface border border-accent/50 hover:bg-champagne shrink-0 transition-colors duration-state-change">
+            <svg class="w-[22px] h-[22px]" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- 6. Booking and Contact Section -->
+    <section id="contact" class="cv-section py-gutter-2xl md:py-section bg-light-surface">
+      <div class="reveal-on-scroll max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-start">
+        <!-- Contact Details & Direct Buttons -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="eyebrow-line h-px w-10 bg-accent" aria-hidden="true"></span>
+            <span data-i18n="contactEyebrow" class="font-label text-label-md text-light-secondary">संपर्क आणि बुकिंग</span>
+          </div>
+
+          <h2 data-i18n="contactHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance">
+            आपला खास दिवस आजच ठरवा
+          </h2>
+
+          <p data-i18n="contactSub" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            लग्न, साखरपुडा किंवा केटरिंग चौकशीसाठी थेट संपर्क साधा किंवा खालील फॉर्म भरा.
+          </p>
+
+          <!-- Location & Proprietor Block (Verified from Visiting Card) -->
+          <div class="flex flex-col gap-gutter-sm p-gutter-lg rounded-xl bg-light-surface-container-low border border-light-outline-variant">
+            <div class="flex items-start gap-gutter-md">
+              <svg class="w-6 h-6 text-light-primary mt-0.5 shrink-0" aria-hidden="true"><use href="#icon-location"></use></svg>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-i18n="brandName" class="font-headline text-title-md text-light-primary">वैभव मंगल कार्यालय</span>
+                <span data-i18n="addressFull" class="font-body text-body-md text-light-on-surface-variant">भडगाव रोड, चाळीसगाव, जि. जळगाव, महाराष्ट्र</span>
+                <span data-i18n="proprietorName" class="font-label text-label-md text-light-secondary mt-0.5">भास्कर (भाऊसाहेब) चौधरी — 9422781260 / 9096177737</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Official Visiting Card Showcase (Tap to Zoom in Lightbox) -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-i18n="visitCardLabel" class="font-label text-label-md text-light-secondary">अधिकृत व्हिजिटिंग कार्ड</span>
+              <span data-i18n="visitCardTapHint" class="font-label text-label-sm text-accent">मोठे करण्यासाठी क्लिक करा</span>
+            </div>
+            <button type="button" onclick="openLightbox(9)" aria-label="View official visiting card" class="visitcard-frame w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+              <img src="images/real/visitcard.jpg" data-i18n-alt="imgVisitCardAlt" alt="वैभव मंगल कार्यालय अधिकृत व्हिजिटिंग कार्ड — भास्कर (भाऊसाहेब) चौधरी 9422781260 / 9096177737" width="596" height="335" loading="lazy" decoding="async" class="w-full rounded-xl object-contain bg-dark-surface">
+            </button>
+          </div>
+
+          <!-- Family & Discounted Rates + Quality Service Explanation -->
+          <div class="flex flex-col gap-gutter-sm p-gutter-lg rounded-xl bg-champagne border border-accent/40">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-i18n="ratesHeading" class="font-headline text-title-md text-light-primary">कुटुंब व सर्व कार्यक्रमांसाठी विशेष सवलतीचे दर</span>
+              <span data-i18n="ratesContactTag" class="px-3 py-1 rounded-full bg-light-primary/10 text-light-primary border border-light-primary/20 font-label text-label-sm">आत्ताच संपर्क करा</span>
+            </div>
+            <p data-i18n="ratesQualityDesc" class="font-body text-body-md text-on-champagne text-pretty">
+              आमच्या शुल्कामध्ये प्रशस्त सभागृह, स्वच्छता, सुसज्ज सजावट, अनुभवी पाहुणचार आणि उत्तम दर्जाच्या केटरिंग सेवेचा समावेश आहे — पारदर्शक दरात उच्च दर्जाची सेवा हीच आमची ओळख.
+            </p>
+          </div>
+
+          <!-- WhatsApp & Call Buttons (Verified Numbers from Visiting Card) -->
+          <div class="contact-direct-btns flex flex-wrap gap-gutter-sm sm:gap-gutter-md">
+            <a href="https://wa.me/919422781260" target="_blank" rel="noopener noreferrer" class="btn-cinematic inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg border border-accent-bright/40 hover:bg-light-primary-container transition-colors duration-state-change">
+              <svg class="w-5 h-5 text-accent-bright shrink-0" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              <span data-i18n="whatsappBtn">व्हॉट्सअ‍ॅप करा</span>
+            </a>
+
+            <a href="tel:+919422781260" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <svg class="w-5 h-5 text-light-secondary shrink-0" aria-hidden="true"><use href="#icon-call"></use></svg>
+              <span data-i18n="callBtn">कॉल करा</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Simple Enquiry Form -->
+        <div class="lg:col-span-7 w-full">
+          <form id="enquiry-form" onsubmit="handleEnquirySubmit(event)" class="p-gutter-lg md:p-gutter-2xl rounded-xl bg-light-surface-container-low border border-accent/30 flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <!-- नाव / Name -->
+              <label for="input-name" class="flex flex-col gap-gutter-xs">
+                <span data-i18n="labelName" class="font-label text-label-md text-light-on-surface">नाव</span>
+                <input id="input-name" name="name" type="text" autocomplete="name" required placeholder="आपले पूर्ण नाव" class="form-control">
+              </label>
+
+              <!-- मोबाईल नंबर / Mobile Number -->
+              <label for="input-phone" class="flex flex-col gap-gutter-xs">
+                <span data-i18n="labelPhone" class="font-label text-label-md text-light-on-surface">मोबाईल नंबर</span>
+                <div class="relative flex items-center">
+                  <svg class="w-[18px] h-[18px] absolute left-gutter-md text-light-on-surface-variant pointer-events-none" aria-hidden="true"><use href="#icon-call"></use></svg>
+                  <input id="input-phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel" pattern="[\d\s\+\-]{10,16}" placeholder="+91 98XXX XXXXX" class="form-control form-control-with-icon">
+                </div>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <!-- कार्यक्रमाची तारीख / Event Date -->
+              <label for="input-date" class="flex flex-col gap-gutter-xs">
+                <span data-i18n="labelDate" class="font-label text-label-md text-light-on-surface">कार्यक्रमाची तारीख</span>
+                <input id="input-date" name="date" type="date" required class="form-control">
+              </label>
+
+              <!-- कार्यक्रमाचा प्रकार / Event Type -->
+              <label for="input-type" class="flex flex-col gap-gutter-xs">
+                <span data-i18n="labelType" class="font-label text-label-md text-light-on-surface">कार्यक्रमाचा प्रकार</span>
+                <select id="input-type" name="eventType" class="form-control">
+                  <option value="wedding" data-i18n="optWedding">लग्न समारंभ</option>
+                  <option value="engagement" data-i18n="optEngagement">साखरपुडा</option>
+                  <option value="reception" data-i18n="optReception">रिसेप्शन</option>
+                  <option value="catering" data-i18n="optCatering">केटरिंग चौकशी</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="pt-gutter-sm">
+              <button type="submit" class="btn-cinematic w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-2xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg border border-accent-bright/40 hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change">
+                <span data-i18n="submitBtn">चौकशी पाठवा</span>
+                <svg class="w-5 h-5 text-accent-bright" aria-hidden="true"><use href="#icon-send"></use></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enquiry Confirmation Dialog -->
+  <dialog id="enquiry-success-modal" aria-labelledby="success-modal-title" aria-describedby="success-modal-desc" class="m-auto rounded-xl bg-light-surface text-light-on-surface border border-accent/40 shadow-2xl p-gutter-xl max-w-md w-[calc(100%-2rem)]">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <h2 id="success-modal-title" data-i18n="modalTitle" class="font-headline text-title-lg text-light-primary">चौकशी नोंदवली गेली</h2>
+      <button type="button" aria-label="Close dialog" onclick="document.getElementById('enquiry-success-modal').close()" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors">
+        <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+    </header>
+    <p id="success-modal-desc" data-i18n="modalDesc" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">
+      धन्यवाद! आपली माहिती आमच्यापर्यंत पोहोचली आहे. आम्ही लवकरच आपल्याशी संपर्क साधू.
+    </p>
+    <footer class="flex flex-wrap items-center justify-end gap-gutter-sm">
+      <a id="modal-whatsapp-link" href="https://wa.me/919422781260" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-champagne text-on-champagne border border-accent/50 font-label text-label-md hover:bg-light-surface-container-high transition-colors">
+        <svg class="w-4 h-4 text-light-primary" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+        <span data-i18n="modalWhatsappCta">व्हॉट्सअ‍ॅपवरही पाठवा</span>
+      </a>
+      <button type="button" onclick="document.getElementById('enquiry-success-modal').close()" class="px-gutter-xl py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+        <span data-i18n="modalClose">ठीक आहे</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- 7. Minimal Royal Maroon Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-accent/40 pb-20 sm:pb-0">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-i18n="brandName" class="font-headline text-title-lg text-light-on-primary">वैभव मंगल कार्यालय</span>
+        <span data-i18n="addressFull" class="font-body text-body-md text-champagne">भडगाव रोड, चाळीसगाव, जि. जळगाव, महाराष्ट्र</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-lg">
+        <a href="tel:+919422781260" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-champagne hover:text-accent-bright transition-colors">
+          <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#icon-call"></use></svg>
+          <span>94227 81260</span>
+        </a>
+        <a href="tel:+919096177737" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-champagne hover:text-accent-bright transition-colors">
+          <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#icon-call"></use></svg>
+          <span>90961 77737</span>
+        </a>
+        <a href="https://wa.me/919422781260" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-champagne hover:text-accent-bright transition-colors">
+          <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span data-i18n="footerWhatsapp">व्हॉट्सअ‍ॅप</span>
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-accent/20 py-gutter-md text-center px-gutter-md">
+      <p data-i18n="footerRights" class="font-label text-label-sm text-champagne/90">
+        © २०२६ वैभव मंगल कार्यालय, चाळीसगाव. सर्व हक्क राखीव.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Call Buttons -->
+  <div class="floating-actions" aria-label="Quick Contact Actions">
+    <a href="tel:+919422781260" class="fab-btn fab-call" data-i18n-aria="callBtn" aria-label="कॉल करा">
+      <svg class="w-5 h-5 text-light-primary shrink-0" aria-hidden="true"><use href="#icon-call"></use></svg>
+      <span data-i18n="fabCall" class="fab-label">कॉल करा</span>
+    </a>
+    <a href="https://wa.me/919422781260" target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp" data-i18n-aria="whatsappBtn" aria-label="व्हॉट्सअ‍ॅप करा">
+      <svg class="w-5 h-5 text-accent-bright shrink-0" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+      <span data-i18n="fabWhatsapp" class="fab-label">व्हॉट्सअ‍ॅप</span>
+    </a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
